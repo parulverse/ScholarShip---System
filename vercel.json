@@ -1,0 +1,7 @@
+{
+  "framework": "vite",
+  "rootDirectory": "Scholarship System/frontend",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}
